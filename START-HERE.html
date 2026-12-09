@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Responsive Internship Board - EdVyro project pack</title>
+<style>
+:root{--ink:#20152b;--copy:#4f5869;--accent:#6d28d9;--soft:#f4effc;--line:#e4dcef}
+*{box-sizing:border-box}
+body{margin:0;background:#faf8fd;color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{width:min(860px,calc(100% - 28px));margin:28px auto 56px}
+header{display:flex;gap:14px;align-items:center;margin-bottom:18px}
+header svg{width:46px;height:46px;flex:none}
+header span{font-weight:800;color:#4c1d95;letter-spacing:.01em}
+article{background:#fff;border:1px solid var(--line);border-radius:22px;padding:clamp(20px,5vw,42px)}
+.eyebrow{font-size:.78rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+h1{font-size:clamp(1.9rem,5.5vw,2.8rem);line-height:1.08;margin:8px 0 12px;text-wrap:balance}
+h2{font-size:1.2rem;margin:34px 0 10px;padding-top:18px;border-top:1px solid var(--line)}
+p,li,td{color:var(--copy)}
+strong{color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
+.chips span{padding:6px 11px;border-radius:999px;background:var(--soft);color:#4c1d95;font-weight:700;font-size:.85rem}
+.brief{background:var(--soft);border-radius:16px;padding:4px 20px;border-left:4px solid var(--accent)}
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+td{padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+td:first-child{width:38%;word-break:break-word}
+code{font:600 .86rem ui-monospace,Consolas,monospace;color:#3b0764}
+ol,ul{padding-left:22px} li{margin:6px 0}
+.checklist li::marker{content:"\2610  ";color:var(--accent)}
+.submit{border:2px solid var(--accent);border-radius:16px;padding:6px 20px}
+footer{margin-top:22px;font-size:.85rem;color:#6b7280}
+footer a,article a{color:var(--accent)}
+@media print{body{background:#fff}main{width:100%;margin:0}article{border:0;padding:0}h2{break-after:avoid}}
+</style></head>
+<body><main>
+<header><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><g fill="#1364d8"><path d="M2 12c0-4.714 0-7.071 1.464-8.536C4.93 2 7.286 2 12 2s7.071 0 8.535 1.464C22 4.93 22 7.286 22 12s0 7.071-1.465 8.535C19.072 22 16.714 22 12 22s-7.071 0-8.536-1.465C2 19.072 2 16.714 2 12" opacity=".5"/><path d="M13.488 6.446a.75.75 0 0 1 .53.918l-2.588 9.66a.75.75 0 0 1-1.449-.389l2.589-9.659a.75.75 0 0 1 .918-.53M14.97 8.47a.75.75 0 0 1 1.06 0l.209.208c.635.635 1.165 1.165 1.529 1.642c.384.504.654 1.036.654 1.68s-.27 1.176-.654 1.68c-.364.477-.894 1.007-1.53 1.642l-.208.208a.75.75 0 1 1-1.06-1.06l.171-.172c.682-.682 1.139-1.14 1.434-1.528c.283-.37.347-.586.347-.77s-.064-.4-.347-.77c-.295-.387-.752-.846-1.434-1.528l-.171-.172a.75.75 0 0 1 0-1.06m-7 0a.75.75 0 0 1 1.06 1.06l-.171.172c-.682.682-1.138 1.14-1.434 1.528c-.283.37-.346.586-.346.77s.063.4.346.77c.296.387.752.846 1.434 1.528l.172.172a.75.75 0 1 1-1.061 1.06l-.208-.208c-.636-.635-1.166-1.165-1.53-1.642c-.384-.504-.653-1.036-.653-1.68s.27-1.176.653-1.68c.364-.477.894-1.007 1.53-1.642z"/></g></svg>
+<span>EdVyro project pack</span></header>
+<article>
+<div class="eyebrow">Full Stack Development &middot; Task 1</div>
+<h1>Responsive Internship Board</h1>
+<p>Build an accessible internship listing interface that works on mobile, tablet, and desktop without a framework.</p>
+<div class="chips"><span>Beginner-friendly</span><span>4–6 hours</span><span>11 files</span><span>Pack 2026.12</span></div>
+<h2>The brief</h2>
+<div class="brief"><p>Tarang Learning Collective (fictional) runs free learning programmes and takes interns in eight areas. Students hear about roles on WhatsApp and lose track of them.</p><p>Build the public internship board: search by role or skill, filter by domain and work mode, open the details of a role, and make it work for keyboard and phone users. Use the supplied records and keep their IDs.</p></div>
+<h2>What is in this pack</h2>
+<table><tr><td><code>starter/index.html</code></td><td>Page skeleton: landmarks, labelled search and filters, live result count. TODOs for the radios, card template and dialog.</td></tr><tr><td><code>starter/styles.css</code></td><td>Mobile-first base styles with colour tokens and focus rings. TODOs for cards, columns, states and the dialog.</td></tr><tr><td><code>starter/filter.js</code></td><td>Pure filtering functions to write (work in the browser and in Node tests).</td></tr><tr><td><code>starter/app.js</code></td><td>Browser code: loading data is done; rendering, states, dialog and events are TODOs.</td></tr><tr><td><code>starter/filter.test.js</code></td><td>node --test checks for filter.js, using the real data.</td></tr><tr><td><code>starter/data/internships.json</code></td><td>24 fictional internships (the 5 official seed records plus 19 more, with extra fields).</td></tr><tr><td><code>reference/internship-records-sample.json</code></td><td>The original EdVyro seed file, for comparison. Keep these IDs.</td></tr><tr><td><code>wireframes_360_768_1280.pdf</code></td><td>Printable device frames at scale for sketching the three layouts.</td></tr><tr><td><code>responsive_a11y_test_log.xlsx</code></td><td>Test log: three widths x six checks, and ten keyboard and accessibility checks.</td></tr><tr><td><code>README_template.md</code></td><td>README structure with the screenshot table the brief asks for.</td></tr><tr><td><code>accessibility_notes.md</code></td><td>Accessibility rules for this board, as a checklist.</td></tr></table>
+<h2>Start here: your first hour</h2>
+<ol><li>Sketch the three layouts on <code>wireframes_360_768_1280.pdf</code>.</li><li>In <code>starter/</code>, run <code>node --test</code> and make <code>filter.js</code> pass.</li><li>Serve the folder (<code>npx serve .</code> or <code>python -m http.server</code>) and finish <code>index.html</code> and <code>app.js</code>.</li><li>Add the loading, empty and error states (rename the JSON file once to see the error).</li><li>Fill <code>responsive_a11y_test_log.xlsx</code>, add screenshots and deploy (GitHub Pages or Netlify).</li></ol>
+<h2>Passing checklist</h2>
+<p>The reviewer checks each of these. Tick them off before you submit.</p>
+<ul class="checklist"><li>Plan the page structure and create reusable internship card data.</li><li>Build search and domain filters with empty and error states.</li><li>Add keyboard navigation, form labels, and responsive layouts.</li><li>Put your work and a short explanation in one public or view-only link.</li></ul>
+<h2>What strong work looks like</h2>
+<ul><li>Filters combine and the count updates and is announced.</li><li>Works with keyboard only, including the dialog.</li><li>No sideways scrolling at 360 px; tidy columns on wider screens.</li><li>Loading, empty and error states each offer a next step.</li><li>Data rendered with textContent.</li></ul>
+<h2>Common mistakes</h2>
+<ul><li>Opening index.html from the file system so fetch() fails.</li><li>Using div or span as buttons.</li><li>innerHTML with record data.</li><li>Forgetting to return focus after closing the dialog.</li><li>Filtering only the title, not skills.</li></ul>
+<h2>Free tools that work for this task</h2><p>VS Code, Node.js 22.13+ (for node --test), Browser developer tools, GitHub Pages or Netlify, WebAIM contrast checker.</p>
+<h2>What to submit</h2>
+<div class="submit"><p><strong>Deliverable:</strong> Public GitHub repository plus a deployed preview URL and README screenshots.</p><p>Submit one public or view-only link. Put supporting files in the same repository, folder, or project page so one link is enough.</p>
+<p>Videos go on Google Drive shared as &ldquo;Anyone with the link&rdquo;. YouTube links are not accepted.</p></div>
+<footer><p>Every person, company, product and number in this pack is fictional and made by EdVyro for practice.
+You may use these files in your submission and your portfolio. Online guide for this task:
+<a href="https://edvyro.in/datasets/task-kits/full-stack-development-task-1.html">https://edvyro.in/datasets/task-kits/full-stack-development-task-1.html</a></p><p>Track icon: Solar Icons by 480 Design, CC BY 4.0.</p></footer>
+</article></main></body></html>

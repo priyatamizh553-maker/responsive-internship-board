@@ -1,0 +1,227 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Internships | Tarang Learning Collective</title>
+
+  <meta name="description"
+    content="Search and filter open internships at Tarang Learning Collective.">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <a class="skip-link" href="#results">
+    Skip to internships
+  </a>
+
+  <!-- Header -->
+  <header class="site-header">
+    <p class="org">Tarang Learning Collective</p>
+
+    <h1>Internships</h1>
+
+    <p class="lead">
+      Remote, hybrid and on-site roles for students.
+      Search by role or skill.
+    </p>
+  </header>
+
+  <main>
+
+    <!-- Search and filters -->
+    <form class="filters"
+      role="search"
+      aria-label="Filter internships"
+      novalidate>
+
+      <!-- Search -->
+      <div class="field">
+        <label for="q">Search by role or skill</label>
+
+        <input
+          id="q"
+          name="q"
+          type="search"
+          autocomplete="off"
+          placeholder="e.g. SQL, Figma, writer">
+      </div>
+
+      <!-- Domain filter -->
+      <div class="field">
+        <label for="domain">Domain</label>
+
+        <select id="domain" name="domain">
+          <option value="all">All domains</option>
+        </select>
+      </div>
+
+      <!-- Work mode filter -->
+      <fieldset class="field">
+        <legend>Work mode</legend>
+
+        <div class="radio-group">
+
+          <label>
+            <input
+              type="radio"
+              name="mode"
+              value="all"
+              checked>
+            Any
+          </label>
+
+          <label>
+            <input
+              type="radio"
+              name="mode"
+              value="Remote">
+            Remote
+          </label>
+
+          <label>
+            <input
+              type="radio"
+              name="mode"
+              value="Hybrid">
+            Hybrid
+          </label>
+
+          <label>
+            <input
+              type="radio"
+              name="mode"
+              value="On-site">
+            On-site
+          </label>
+
+        </div>
+      </fieldset>
+
+    </form>
+
+    <!-- Result count -->
+    <p
+      id="count"
+      class="count"
+      aria-live="polite"
+      aria-atomic="true">
+    </p>
+
+    <!-- Internship results -->
+    <section
+      id="results"
+      aria-labelledby="results-heading"
+      tabindex="-1">
+
+      <h2
+        id="results-heading"
+        class="visually-hidden">
+        Internship Results
+      </h2>
+
+      <!-- Loading, empty and error messages -->
+      <div
+        id="state"
+        class="state"
+        role="status"
+        aria-live="polite"
+        hidden>
+      </div>
+
+      <!-- Internship cards appear here -->
+      <ul id="list" class="cards"></ul>
+
+    </section>
+
+  </main>
+
+  <!-- Internship card template -->
+  <template id="card-template">
+
+    <li class="card">
+
+      <div class="card-content">
+
+        <h3 class="card-title"></h3>
+
+        <p class="card-meta">
+          <span class="card-domain"></span>
+          <span class="card-mode"></span>
+          <span class="card-location"></span>
+        </p>
+
+        <h4>Required skills</h4>
+
+        <ul class="skill-list"></ul>
+
+        <p class="card-openings"></p>
+
+        <p class="card-deadline"></p>
+
+        <button
+          type="button"
+          class="details-btn">
+          View internship details
+        </button>
+
+      </div>
+
+    </li>
+
+  </template>
+
+  <!-- Internship details dialog -->
+  <dialog
+    id="details"
+    aria-labelledby="details-title"
+    aria-describedby="details-description">
+
+    <div class="dialog-content">
+
+      <h2 id="details-title">
+        Internship Details
+      </h2>
+
+      <div
+        id="details-description"
+        class="details-description">
+
+        <!-- JavaScript adds the selected internship details here -->
+
+      </div>
+
+      <button
+        type="button"
+        id="details-close"
+        class="close-btn">
+        Close
+      </button>
+
+    </div>
+
+  </dialog>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+
+    <p>
+      Tarang Learning Collective
+    </p>
+
+    <p>
+      Fictional organisation and data for an EdVyro practice task.
+    </p>
+
+  </footer>
+
+  <!-- JavaScript files -->
+  <script src="filter.js"></script>
+  <script src="app.js"></script>
+
+</body>
+</html>
